@@ -1,0 +1,2053 @@
+{
+ "regions": [
+  {
+   "name": "game",
+   "page": 48,
+   "first": "0x6300",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 7462,
+     "length": 40192
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "sprites",
+   "region": "game",
+   "page": 64,
+   "pages": 10,
+   "pictures": [
+    "hero",
+    "foe",
+    "room",
+    "prize",
+    "mutoid",
+    "scarface",
+    "skull",
+    "host",
+    "cobra",
+    "blast",
+    "small",
+    "stage"
+   ]
+  },
+  {
+   "name": "scene",
+   "region": "game",
+   "page": 74,
+   "pages": 3,
+   "pictures": [
+    "gifts",
+    "winner"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "sprites",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "common",
+   "first": 0,
+   "count": 64
+  },
+  {
+   "name": "arena1",
+   "first": 64,
+   "count": 192
+  },
+  {
+   "name": "arena2",
+   "first": 64,
+   "count": 192
+  },
+  {
+   "name": "arena3",
+   "first": 64,
+   "count": 192
+  },
+  {
+   "name": "stage",
+   "first": 64,
+   "count": 192
+  },
+  {
+   "name": "winner",
+   "first": 64,
+   "count": 192
+  }
+ ],
+ "pictures": [
+  {
+   "id": "hero/up0",
+   "region": "game",
+   "address": "0x8914",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/up1",
+   "region": "game",
+   "address": "0x8965",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/up_right0",
+   "region": "game",
+   "address": "0x89B6",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/up_right1",
+   "region": "game",
+   "address": "0x8A07",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/right0",
+   "region": "game",
+   "address": "0x8A58",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/right1",
+   "region": "game",
+   "address": "0x8AA9",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/down_right0",
+   "region": "game",
+   "address": "0x8AFA",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/down_right1",
+   "region": "game",
+   "address": "0x8B4B",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/down0",
+   "region": "game",
+   "address": "0x8B9C",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/down1",
+   "region": "game",
+   "address": "0x8BED",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "room/exit",
+   "region": "game",
+   "address": "0x8C3E",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/ring",
+   "region": "game",
+   "address": "0x8C8F",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/gunship",
+   "region": "game",
+   "address": "0x8CE0",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/mine0",
+   "region": "game",
+   "address": "0x8D31",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/mine1",
+   "region": "game",
+   "address": "0x8D82",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "prize/triple",
+   "region": "game",
+   "address": "0x8DD3",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "prize/shield",
+   "region": "game",
+   "address": "0x8E24",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "prize/bomb",
+   "region": "game",
+   "address": "0x8E75",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "prize/spray",
+   "region": "game",
+   "address": "0x8EC6",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "prize/saws",
+   "region": "game",
+   "address": "0x8F17",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "prize/gift",
+   "region": "game",
+   "address": "0x8F68",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "prize/gold",
+   "region": "game",
+   "address": "0x8FB9",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "prize/cash",
+   "region": "game",
+   "address": "0x900A",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "mutoid/shoulder",
+   "region": "game",
+   "address": "0x905B",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "mutoid/arm",
+   "region": "game",
+   "address": "0x90AC",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "mutoid/wheel",
+   "region": "game",
+   "address": "0x90FD",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "mutoid/base",
+   "region": "game",
+   "address": "0x914E",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "mutoid/chest",
+   "region": "game",
+   "address": "0x919F",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "mutoid/head0",
+   "region": "game",
+   "address": "0x91F0",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/0",
+   "region": "game",
+   "address": "0x9241",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/1",
+   "region": "game",
+   "address": "0x9292",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/2",
+   "region": "game",
+   "address": "0x92E3",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/3",
+   "region": "game",
+   "address": "0x9334",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/4",
+   "region": "game",
+   "address": "0x9385",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/5",
+   "region": "game",
+   "address": "0x93D6",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/dead0",
+   "region": "game",
+   "address": "0x9427",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/dead1",
+   "region": "game",
+   "address": "0x9478",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/ball0",
+   "region": "game",
+   "address": "0x94C9",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/ball1",
+   "region": "game",
+   "address": "0x951A",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/ball2",
+   "region": "game",
+   "address": "0x956B",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/ball3",
+   "region": "game",
+   "address": "0x95BC",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/side0",
+   "region": "game",
+   "address": "0x960D",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/side1",
+   "region": "game",
+   "address": "0x965E",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/side2",
+   "region": "game",
+   "address": "0x96AF",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/top0",
+   "region": "game",
+   "address": "0x9700",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/helmet0",
+   "region": "game",
+   "address": "0x9751",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/helmet1",
+   "region": "game",
+   "address": "0x97A2",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/helmet2",
+   "region": "game",
+   "address": "0x97F3",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/chin0",
+   "region": "game",
+   "address": "0x9844",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/top1",
+   "region": "game",
+   "address": "0x9895",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/brow",
+   "region": "game",
+   "address": "0x98E6",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/eye",
+   "region": "game",
+   "address": "0x9937",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/mouth",
+   "region": "game",
+   "address": "0x9988",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "scarface/chin1",
+   "region": "game",
+   "address": "0x99D9",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/shield0",
+   "region": "game",
+   "address": "0x9A2A",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/shield1",
+   "region": "game",
+   "address": "0x9A7B",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/shield2",
+   "region": "game",
+   "address": "0x9ACC",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "mutoid/head1",
+   "region": "game",
+   "address": "0x9B1D",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "hero/saw",
+   "region": "game",
+   "address": "0x9B6E",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/droid0",
+   "region": "game",
+   "address": "0x9BBF",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/droid1",
+   "region": "game",
+   "address": "0x9C10",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/droid2",
+   "region": "game",
+   "address": "0x9C61",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/eye0",
+   "region": "game",
+   "address": "0x9CB2",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/eye1",
+   "region": "game",
+   "address": "0x9D03",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "mutoid/head2",
+   "region": "game",
+   "address": "0x9D54",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "mutoid/hurt",
+   "region": "game",
+   "address": "0x9DA5",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "cobra/head0",
+   "region": "game",
+   "address": "0x9DF6",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "cobra/head1",
+   "region": "game",
+   "address": "0x9E47",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "cobra/body",
+   "region": "game",
+   "address": "0x9E98",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "skull/side0",
+   "region": "game",
+   "address": "0x9EE9",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "skull/side1",
+   "region": "game",
+   "address": "0x9F3A",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "skull/side2",
+   "region": "game",
+   "address": "0x9F8B",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "skull/top",
+   "region": "game",
+   "address": "0x9FDC",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "skull/face",
+   "region": "game",
+   "address": "0xA02D",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "skull/jaw",
+   "region": "game",
+   "address": "0xA07E",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "host/shoulder",
+   "region": "game",
+   "address": "0xA0CF",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "host/arm",
+   "region": "game",
+   "address": "0xA120",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "host/head0",
+   "region": "game",
+   "address": "0xA171",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "host/chest",
+   "region": "game",
+   "address": "0xA1C2",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "host/head1",
+   "region": "game",
+   "address": "0xA213",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "host/head2",
+   "region": "game",
+   "address": "0xA264",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "host/hurt",
+   "region": "game",
+   "address": "0xA2B5",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/end0",
+   "region": "game",
+   "address": "0xA357",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/fat0",
+   "region": "game",
+   "address": "0xA3A8",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/fat1",
+   "region": "game",
+   "address": "0xA3F9",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/fat2",
+   "region": "game",
+   "address": "0xA44A",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/fat3",
+   "region": "game",
+   "address": "0xA49B",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "cobra/head2",
+   "region": "game",
+   "address": "0xA4EC",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "cobra/head3",
+   "region": "game",
+   "address": "0xA53D",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/worm0",
+   "region": "game",
+   "address": "0xA58E",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/worm1",
+   "region": "game",
+   "address": "0xA5DF",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/worm2",
+   "region": "game",
+   "address": "0xA630",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/worm3",
+   "region": "game",
+   "address": "0xA681",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/tank0",
+   "region": "game",
+   "address": "0xA6D2",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/tank1",
+   "region": "game",
+   "address": "0xA723",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/tank2",
+   "region": "game",
+   "address": "0xA774",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "cobra/fire",
+   "region": "game",
+   "address": "0xA7C5",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/beetle",
+   "region": "game",
+   "address": "0xA816",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/end1",
+   "region": "game",
+   "address": "0xA867",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/end2",
+   "region": "game",
+   "address": "0xA8B8",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/end3",
+   "region": "game",
+   "address": "0xA909",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/runner0",
+   "region": "game",
+   "address": "0xA95A",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/runner1",
+   "region": "game",
+   "address": "0xA9AB",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "foe/runner2",
+   "region": "game",
+   "address": "0xA9FC",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/end4",
+   "region": "game",
+   "address": "0xAA4D",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/end5",
+   "region": "game",
+   "address": "0xAA9E",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "prize/life",
+   "region": "game",
+   "address": "0xAAEF",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "blast/splinter",
+   "region": "game",
+   "address": "0xABE2",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "small/shot",
+   "region": "game",
+   "address": "0x88DE",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8
+  },
+  {
+   "id": "small/spray1",
+   "region": "game",
+   "address": "0x88E7",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8
+  },
+  {
+   "id": "small/spray2",
+   "region": "game",
+   "address": "0x88F0",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8
+  },
+  {
+   "id": "small/spray3",
+   "region": "game",
+   "address": "0x88F9",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8
+  },
+  {
+   "id": "small/shell",
+   "region": "game",
+   "address": "0x8902",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8
+  },
+  {
+   "id": "small/drop",
+   "region": "game",
+   "address": "0x890B",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8
+  },
+  {
+   "id": "gifts/empty",
+   "region": "game",
+   "address": "0x6C7B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/frame0",
+   "region": "game",
+   "address": "0x6C9B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/frame1",
+   "region": "game",
+   "address": "0x6CBB",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/cash",
+   "region": "game",
+   "address": "0x6CDB",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/thing4",
+   "region": "game",
+   "address": "0x6CFB",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/thing5",
+   "region": "game",
+   "address": "0x6D1B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/thing6",
+   "region": "game",
+   "address": "0x6D3B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/car",
+   "region": "game",
+   "address": "0x6D5B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/mower",
+   "region": "game",
+   "address": "0x6D7B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/video",
+   "region": "game",
+   "address": "0x6D9B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/meat",
+   "region": "game",
+   "address": "0x6DBB",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/toaster",
+   "region": "game",
+   "address": "0x6DDB",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/money",
+   "region": "game",
+   "address": "0x6DFB",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/console",
+   "region": "game",
+   "address": "0x6E1B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/case",
+   "region": "game",
+   "address": "0x6E3B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/helmet",
+   "region": "game",
+   "address": "0x6E5B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/plane",
+   "region": "game",
+   "address": "0x6E7B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/logo0",
+   "region": "game",
+   "address": "0x6E9B",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/logo1",
+   "region": "game",
+   "address": "0x6EBB",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/logo2",
+   "region": "game",
+   "address": "0x6EDB",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "gifts/black",
+   "region": "game",
+   "address": "0x6EFB",
+   "sets": [
+    "common"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16
+  },
+  {
+   "id": "stage/walk0",
+   "region": "game",
+   "address": "0xD28C",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/walk1",
+   "region": "game",
+   "address": "0xD2D4",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/walk2",
+   "region": "game",
+   "address": "0xD31C",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/walk3",
+   "region": "game",
+   "address": "0xD364",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/walk4",
+   "region": "game",
+   "address": "0xD3AC",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/walk5",
+   "region": "game",
+   "address": "0xD3F4",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/walk6",
+   "region": "game",
+   "address": "0xD43C",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/walk7",
+   "region": "game",
+   "address": "0xD484",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/girl0",
+   "region": "game",
+   "address": "0xD4CC",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/girl1",
+   "region": "game",
+   "address": "0xD514",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/cheer0",
+   "region": "game",
+   "address": "0xD55C",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/cheer1",
+   "region": "game",
+   "address": "0xD5A4",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "stage/wave",
+   "region": "game",
+   "address": "0xD5EC",
+   "sets": [
+    "sprites"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24
+  },
+  {
+   "id": "winner/waits",
+   "region": "game",
+   "address": "0xAC33",
+   "sets": [
+    "common",
+    "winner"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 136
+  },
+  {
+   "id": "winner/wins",
+   "region": "game",
+   "address": "0xAF63",
+   "sets": [
+    "common",
+    "winner"
+   ],
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 136
+  }
+ ],
+ "data": [
+  {
+   "id": "texts_ending",
+   "region": "game",
+   "address": "0x6300",
+   "length": 157
+  },
+  {
+   "id": "texts_won",
+   "region": "game",
+   "address": "0x639D",
+   "length": 16
+  },
+  {
+   "id": "texts_blank",
+   "region": "game",
+   "address": "0x63AD",
+   "length": 15
+  },
+  {
+   "id": "texts_plan_frame0",
+   "region": "game",
+   "address": "0x63BC",
+   "length": 16
+  },
+  {
+   "id": "texts_plan_blank",
+   "region": "game",
+   "address": "0x63CC",
+   "length": 9
+  },
+  {
+   "id": "texts_plan1",
+   "region": "game",
+   "address": "0x63D5",
+   "length": 13
+  },
+  {
+   "id": "texts_plan2",
+   "region": "game",
+   "address": "0x63E2",
+   "length": 13
+  },
+  {
+   "id": "texts_plan3",
+   "region": "game",
+   "address": "0x63EF",
+   "length": 13
+  },
+  {
+   "id": "texts_title_frame",
+   "region": "game",
+   "address": "0x63FC",
+   "length": 16
+  },
+  {
+   "id": "texts_title",
+   "region": "game",
+   "address": "0x640C",
+   "length": 209
+  },
+  {
+   "id": "texts_keys",
+   "region": "game",
+   "address": "0x64DD",
+   "length": 78
+  },
+  {
+   "id": "texts_game_over",
+   "region": "game",
+   "address": "0x652B",
+   "length": 33
+  },
+  {
+   "id": "texts_high_score",
+   "region": "game",
+   "address": "0x654C",
+   "length": 35
+  },
+  {
+   "id": "texts_total",
+   "region": "game",
+   "address": "0x7CDC",
+   "length": 24
+  },
+  {
+   "id": "texts_key_names",
+   "region": "game",
+   "address": "0x7F9A",
+   "length": 31
+  },
+  {
+   "id": "texts_hit_a_key",
+   "region": "game",
+   "address": "0xEA0C",
+   "length": 13
+  },
+  {
+   "id": "texts_best",
+   "region": "game",
+   "address": "0xCEA6",
+   "length": 5
+  },
+  {
+   "id": "texts_tune_credit",
+   "region": "game",
+   "address": "0xF477",
+   "length": 25
+  },
+  {
+   "id": "texts_arena3",
+   "region": "game",
+   "address": "0x6706",
+   "length": 17
+  },
+  {
+   "id": "text_font",
+   "region": "game",
+   "address": "0x8706",
+   "length": 472
+  },
+  {
+   "id": "text_signs",
+   "region": "game",
+   "address": "0x6BEF",
+   "length": 56
+  },
+  {
+   "id": "places_stage",
+   "region": "game",
+   "address": "0xD634",
+   "length": 384
+  },
+  {
+   "id": "tiles_stage",
+   "region": "game",
+   "address": "0xD7B4",
+   "length": 1530
+  },
+  {
+   "id": "places_arena1",
+   "region": "game",
+   "address": "0xDDAE",
+   "length": 384
+  },
+  {
+   "id": "tiles_arena1",
+   "region": "game",
+   "address": "0xDF2E",
+   "length": 414
+  },
+  {
+   "id": "places_arena2",
+   "region": "game",
+   "address": "0xE0CC",
+   "length": 384
+  },
+  {
+   "id": "tiles_arena2",
+   "region": "game",
+   "address": "0xE24C",
+   "length": 432
+  },
+  {
+   "id": "won_0",
+   "region": "game",
+   "address": "0xB4AA",
+   "length": 33
+  },
+  {
+   "id": "won_1",
+   "region": "game",
+   "address": "0xB4CB",
+   "length": 36
+  },
+  {
+   "id": "won_2",
+   "region": "game",
+   "address": "0xB4EF",
+   "length": 35
+  },
+  {
+   "id": "won_3",
+   "region": "game",
+   "address": "0xB512",
+   "length": 36
+  },
+  {
+   "id": "won_4",
+   "region": "game",
+   "address": "0xB536",
+   "length": 33
+  },
+  {
+   "id": "won_5",
+   "region": "game",
+   "address": "0xB557",
+   "length": 34
+  },
+  {
+   "id": "won_6",
+   "region": "game",
+   "address": "0xB579",
+   "length": 35
+  },
+  {
+   "id": "won_7",
+   "region": "game",
+   "address": "0xB59C",
+   "length": 36
+  },
+  {
+   "id": "won_8",
+   "region": "game",
+   "address": "0xB5C0",
+   "length": 35
+  },
+  {
+   "id": "won_9",
+   "region": "game",
+   "address": "0xB5E3",
+   "length": 29
+  },
+  {
+   "id": "tables_floor",
+   "region": "game",
+   "address": "0x73EC",
+   "length": 28
+  },
+  {
+   "id": "tables_plans",
+   "region": "game",
+   "address": "0x7656",
+   "length": 60
+  },
+  {
+   "id": "tables_mirror",
+   "region": "game",
+   "address": "0x7D00",
+   "length": 256
+  },
+  {
+   "id": "tables_holes",
+   "region": "game",
+   "address": "0x7E00",
+   "length": 256
+  },
+  {
+   "id": "tables_keyboard",
+   "region": "game",
+   "address": "0x7C04",
+   "length": 48
+  },
+  {
+   "id": "tables_keys",
+   "region": "game",
+   "address": "0xCF59",
+   "length": 18
+  },
+  {
+   "id": "tables_lights",
+   "region": "game",
+   "address": "0xC71E",
+   "length": 76
+  },
+  {
+   "id": "tables_light",
+   "region": "game",
+   "address": "0xC7C0",
+   "length": 14
+  },
+  {
+   "id": "tables_notes",
+   "region": "game",
+   "address": "0xF387",
+   "length": 168
+  },
+  {
+   "id": "tables_chords",
+   "region": "game",
+   "address": "0xF42F",
+   "length": 72
+  },
+  {
+   "id": "tables_volumes",
+   "region": "game",
+   "address": "0xF500",
+   "length": 256
+  },
+  {
+   "id": "tables_song",
+   "region": "game",
+   "address": "0xF931",
+   "length": 8
+  },
+  {
+   "id": "tables_commands",
+   "region": "game",
+   "address": "0xF733",
+   "length": 56
+  },
+  {
+   "id": "tables_parts",
+   "region": "game",
+   "address": "0xF939",
+   "length": 1735
+  },
+  {
+   "id": "tables_prizes",
+   "region": "game",
+   "address": "0xB498",
+   "length": 18
+  }
+ ]
+}

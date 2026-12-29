@@ -1,0 +1,4 @@
+../rules/things.c
+../rules/player.c
+../rules/rooms.c
+far.c
