@@ -4,6 +4,16 @@ A mod for the ZX Spectrum Next of the Spectrum game Smash T.V., by Probe for Oce
 
 <img src="docs/screenshots/title.png" width="256" height="192" alt="The loading screen"> <img src="docs/screenshots/mutoid.png" width="256" height="192" alt="Mutoid Man on his tank"> <img src="docs/screenshots/crowd.png" width="256" height="192" alt="Droids and gunships close in on the player">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Smash T.V. Enhancer](https://spun.nextbestnetwork.com/catalogue/4iyuu9). On a Next with SPUN:
+
+```
+.spun get 4iyuu9
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/4iyuu9/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/smash_tv](https://www.stalepixels.com/dev/spooge/smash_tv/).
+
 ## Start it
 
 Open `SmashTV.nex` in the NextZXOS Browser. The first run downloads the original tape image through the Next's WiFi and saves it as `Smash TV (Erbe).tzx`, beside the NEX. Later runs need no network. You can also put the file there yourself: the tape by Erbe, 47655 bytes, CRC32 `986FFC66`. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
